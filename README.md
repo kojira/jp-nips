@@ -11,7 +11,9 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 
 - [JP-01: Drawings（お絵描き）](JP-01.md)
 - [JP-02: Drawing Collaboration（コラボ・描き足し）](JP-02.md)
-- [JP-03: Songs, Studio Forks and Mixes（曲・スタジオ・ミックス）](JP-03.md)
+- [JP-03: Songs（曲）](JP-03.md)
+- [JP-04: Song Forks（曲のフォーク）](JP-04.md)
+- [JP-05: Song and Drawing Mix（曲と絵の組み合わせ）](JP-05.md)
 - [JP-06: Color Palettes（パレット）](JP-06.md)
 - [JP-07: Yo](JP-07.md)
 
@@ -19,7 +21,9 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | ---- | -------- | ---- | ---- |
 | [JP-01](JP-01.md) | Drawings | `31892` | draft |
 | [JP-02](JP-02.md) | Drawing Collaboration | `31892`, `31893` | draft |
-| [JP-03](JP-03.md) | Songs, Studio Forks and Mixes | `30078`, `31892` | draft |
+| [JP-03](JP-03.md) | Songs | `30078` | draft |
+| [JP-04](JP-04.md) | Song Forks | `30078` | draft |
+| [JP-05](JP-05.md) | Song and Drawing Mix | `30078`, `31892` | draft |
 | [JP-06](JP-06.md) | Color Palettes | `31899` | draft |
 | [JP-07](JP-07.md) | Yo | `7` | draft |
 
@@ -28,8 +32,8 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | kind    | description          | JP-NIP |
 | ------- | -------------------- | ------ |
 | `7`     | Yo（NIP-25 のリアクション `:yo:` をプロフィールへ） | [07](JP-07.md) |
-| `30078` | Song（`d` が `sfx-song/…`。NIP-78 の上に定義） | [03](JP-03.md) |
-| `31892` | Drawing              | [01](JP-01.md), [02](JP-02.md), [03](JP-03.md) |
+| `30078` | Song（`d` が `sfx-song/…`。NIP-78 の上に定義） | [03](JP-03.md), [04](JP-04.md), [05](JP-05.md) |
+| `31892` | Drawing              | [01](JP-01.md), [02](JP-02.md), [05](JP-05.md) |
 | `31893` | Drawing Collab Setting | [02](JP-02.md) |
 | `31899` | Color Palette        | [06](JP-06.md) |
 
@@ -41,8 +45,8 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | `layers`  | レイヤーの数                 | --                      | [01](JP-01.md) |
 | `collab`  | `follows` / `anyone` / `none` | --                    | [02](JP-02.md) |
 | `history` | 設定                        | 時刻                    | [02](JP-02.md) |
-| `mix`     | event id                    | アドレス                | [03](JP-03.md) |
-| `scene`   | event id                    | アドレス, 小節          | [03](JP-03.md) |
+| `mix`     | event id                    | アドレス                | [05](JP-05.md) |
+| `scene`   | event id                    | アドレス, 小節          | [05](JP-05.md) |
 
 ## 今後
 
