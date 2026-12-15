@@ -1,11 +1,11 @@
 # JP-NIPs
 
-JP-NIPs は、日本の Nostr クライアント（まずは「のすにゃ」）が使っている独自のイベントの仕様をまとめたものです。書き方は [nostr-protocol/nips](https://github.com/nostr-protocol/nips) に合わせています。本家の NIP ではありません。
+JP-NIPs は、日本の Nostr クライアントで使われている独自イベントの仕様をまとめたものです。どのクライアントでも実装できます。書き方は [nostr-protocol/nips](https://github.com/nostr-protocol/nips) に合わせています。本家の NIP ではありません。
 
-> JP-NIPs documents custom Nostr event formats used by Japanese clients (starting with nosnya), written in the style of the official NIPs. They are not official NIPs.
+> JP-NIPs documents custom Nostr event formats used by Japanese Nostr clients, written in the style of the official NIPs. They are not official NIPs.
 
 - 番号は `JP-01` のように付けます。本家の NIP 番号とは関係ありません。
-- 書かれていることは、のすにゃの実装に合わせています。実装とずれがあるところは、各文書の末尾の「実装メモ」に書いています。
+- 既存のイベントとの互換にかかわることは、各文書の末尾の「互換性の注意」に書いています。
 
 ## 一覧
 
@@ -43,7 +43,7 @@ JP-NIPs は、日本の Nostr クライアント（まずは「のすにゃ」�
 
 ## 今後
 
-のすにゃ独自のもので、ほかのクライアントとの相互運用にかかわるもののうち、まだ文書にしていない候補です。
+クライアントのあいだの相互運用にかかわるもののうち、まだ文書にしていない候補です。
 
 - **Yo**: NIP-25 の kind `7` のリアクション `:yo:`（NIP-30 のカスタム絵文字）を、相手の最新の kind `0` に送るもの。仕様は [kojira/nostr-yo](https://github.com/kojira/nostr-yo/blob/main/SPEC.md) にあります。
 - **クラスターの発見**: NIP-66 の kind `30166`（リレーの報告）と kind `10166`（報告の間隔）を、`C` タグのクラスター名で問い合わせて、使うリレーを見つけるもの。投稿に付ける `["C", <クラスター名>]` タグもここに含まれます。
