@@ -13,6 +13,7 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 - [JP-02: Drawing Collaboration（コラボ・描き足し）](JP-02.md)
 - [JP-03: Songs, Studio Forks and Mixes（曲・スタジオ・ミックス）](JP-03.md)
 - [JP-04: Color Palettes（パレット）](JP-04.md)
+- [JP-05: Yo](JP-05.md)
 
 | 番号 | タイトル | kind | 状態 |
 | ---- | -------- | ---- | ---- |
@@ -20,11 +21,13 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | [JP-02](JP-02.md) | Drawing Collaboration | `31892`, `31893` | draft |
 | [JP-03](JP-03.md) | Songs, Studio Forks and Mixes | `30078`, `31892` | draft |
 | [JP-04](JP-04.md) | Color Palettes | `31899` | draft |
+| [JP-05](JP-05.md) | Yo | `7` | draft |
 
 ## Event Kinds
 
 | kind    | description          | JP-NIP |
 | ------- | -------------------- | ------ |
+| `7`     | Yo（NIP-25 のリアクション `:yo:` をプロフィールへ） | [05](JP-05.md) |
 | `30078` | Song（`d` が `sfx-song/…`。NIP-78 の上に定義） | [03](JP-03.md) |
 | `31892` | Drawing              | [01](JP-01.md), [02](JP-02.md), [03](JP-03.md) |
 | `31893` | Drawing Collab Setting | [02](JP-02.md) |
@@ -45,7 +48,6 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 
 クライアントのあいだの相互運用にかかわるもののうち、まだ文書にしていない候補です。
 
-- **Yo**: NIP-25 の kind `7` のリアクション `:yo:`（NIP-30 のカスタム絵文字）を、相手の最新の kind `0` に送るもの。仕様は [kojira/nostr-yo](https://github.com/kojira/nostr-yo/blob/main/SPEC.md) にあります。
 - **クラスターの発見**: NIP-66 の kind `30166`（リレーの報告）と kind `10166`（報告の間隔）を、`C` タグのクラスター名で問い合わせて、使うリレーを見つけるもの。投稿に付ける `["C", <クラスター名>]` タグもここに含まれます。
 
 ## License
