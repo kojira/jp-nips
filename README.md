@@ -16,6 +16,7 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 - [JP-05: Song and Drawing Mix（曲と絵の組み合わせ）](JP-05.md)
 - [JP-06: Color Palettes（パレット）](JP-06.md)
 - [JP-07: Yo](JP-07.md)
+- [JP-08: Song Lyrics（歌詞）](JP-08.md)
 
 | 番号 | タイトル | kind | 状態 |
 | ---- | -------- | ---- | ---- |
@@ -26,13 +27,14 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | [JP-05](JP-05.md) | Song and Drawing Mix | `30078`, `31892` | draft |
 | [JP-06](JP-06.md) | Color Palettes | `31899` | draft |
 | [JP-07](JP-07.md) | Yo | `7` | draft |
+| [JP-08](JP-08.md) | Song Lyrics | `30078` | draft |
 
 ## Event Kinds
 
 | kind    | description          | JP-NIP |
 | ------- | -------------------- | ------ |
 | `7`     | Yo（NIP-25 のリアクション `:yo:` をプロフィールへ） | [07](JP-07.md) |
-| `30078` | Song（`d` が `sfx-song/…`。NIP-78 の上に定義） | [03](JP-03.md), [04](JP-04.md), [05](JP-05.md) |
+| `30078` | Song（`d` が `sfx-song/…`。NIP-78 の上に定義） | [03](JP-03.md), [04](JP-04.md), [05](JP-05.md), [08](JP-08.md) |
 | `31892` | Drawing              | [01](JP-01.md), [02](JP-02.md), [05](JP-05.md) |
 | `31893` | Drawing Collab Setting | [02](JP-02.md) |
 | `31899` | Color Palette        | [06](JP-06.md) |
