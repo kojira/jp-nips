@@ -17,7 +17,7 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 - [JP-06: Color Palettes（パレット）](JP-06.md)
 - [JP-07: Yo](JP-07.md)
 - [JP-08: Song Lyrics（歌詞）](JP-08.md)
-- [JP-09: Relay Clusters and Load-Aware Assignment（リレーのクラスターと負荷に応じた割り当て）](JP-09.md)
+- [JP-09: Event Distribution Network（EDN、リレーどうしで投稿を持ち合う仕組み）](JP-09.md)
 
 | 番号 | タイトル | kind | 状態 |
 | ---- | -------- | ---- | ---- |
@@ -29,7 +29,7 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | [JP-06](JP-06.md) | Color Palettes | `31899` | draft |
 | [JP-07](JP-07.md) | Yo | `7` | draft |
 | [JP-08](JP-08.md) | Song Lyrics | `30078` | draft |
-| [JP-09](JP-09.md) | Relay Clusters and Load-Aware Assignment | `30166`, `30167`, `30168`, `30169`, `31166`, `1068`, `1018` | draft |
+| [JP-09](JP-09.md) | Event Distribution Network (EDN) | `30166`, `31166` | draft |
 
 ## Event Kinds
 
@@ -38,10 +38,7 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | `7`     | Yo（NIP-25 のリアクション `:yo:` をプロフィールへ） | [07](JP-07.md) |
 | `30078` | Song（`d` が `sfx-song/…`。NIP-78 の上に定義） | [03](JP-03.md), [04](JP-04.md), [05](JP-05.md), [08](JP-08.md) |
 | `30166` | リレーの報告（NIP-66 の上に負荷と受けられる量を足す） | [09](JP-09.md) |
-| `30167` | 外から測った稼働の記録 | [09](JP-09.md) |
-| `30168` | 接続チケット | [09](JP-09.md) |
-| `30169` | メンバーと重みのまとめ | [09](JP-09.md) |
-| `31166` | クラスターのポリシー | [09](JP-09.md) |
+| `31166` | 運営者が認める EDN のメンバーの一覧 | [09](JP-09.md) |
 | `31892` | Drawing              | [01](JP-01.md), [02](JP-02.md), [05](JP-05.md) |
 | `31893` | Drawing Collab Setting | [02](JP-02.md) |
 | `31899` | Color Palette        | [06](JP-06.md) |
@@ -56,15 +53,10 @@ JP-NIPs は、日本の Nostr クライアントで使われている独自イ�
 | `history` | 設定                        | 時刻                    | [02](JP-02.md) |
 | `mix`     | event id                    | アドレス                | [05](JP-05.md) |
 | `scene`   | event id                    | アドレス, 小節          | [05](JP-05.md) |
-| `C`       | クラスター名                 | ポリシーのアドレス, バージョン | [09](JP-09.md) |
+| `C`       | EDN の名前                   | --                      | [09](JP-09.md) |
 | `load`    | 0〜100                      | --                      | [09](JP-09.md) |
 | `capacity` | 毎秒の書き込み件数          | 同時接続数              | [09](JP-09.md) |
-| `U`       | 用途（`!` で断る）           | --                      | [09](JP-09.md) |
-| `monitor` | 測った側のリレーの URL        | --                      | [09](JP-09.md) |
-| `sync`    | 取り込み用の URL             | --                      | [09](JP-09.md) |
-| `waiting` | 待たせている投稿の件数        | --                      | [09](JP-09.md) |
-| `relay`   | メンバーの URL               | 重み, `load`            | [09](JP-09.md) |
-| `busy`    | `1`                         | --                      | [09](JP-09.md) |
+| `relay`   | メンバーの URL               | リレーの鍵, 運営者の pubkey | [09](JP-09.md) |
 
 ## License
 
